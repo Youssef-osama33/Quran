@@ -6,11 +6,25 @@
   <title>مصحف القراءات العشر — qiraat-data</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     @font-face {
       font-family: "DigitalKhatt";
       src: url("https://fonts.quran.ws/assets/fonts/digital-khatt-v2.woff2") format("woff2");
+      font-display: swap;
+    }
+
+    /* خط مجمع الملك فهد الرسمي (القلم العثماني الأصلي) */
+    @font-face {
+      font-family: "UthmanicHafs";
+      src: url("https://static-cdn.tarteel.ai/qul/fonts/UthmanicHafs_V22.ttf") format("truetype");
+      font-display: swap;
+    }
+
+    /* نسخة Smart من نفس الخط — أخف وزناً وأنسب للشاشات الصغيرة */
+    @font-face {
+      font-family: "HafsSmart";
+      src: url("https://cdn.jsdelivr.net/gh/thetruetruth/quran-data-kfgqpc@main/hafs-smart/font/hafssmart.8.woff2") format("woff2");
       font-display: swap;
     }
 
@@ -1189,7 +1203,11 @@
             <label for="fontSelect">خط المصحف</label>
             <select id="fontSelect">
               <option value="digitalkhatt">DigitalKhatt (المصحف الرقمي)</option>
+              <option value="uthmanichafs">القلم العثماني الرسمي (مجمع الملك فهد)</option>
+              <option value="hafssmart">Hafs Smart (نسخة خفيفة للشاشات)</option>
               <option value="amiri">Amiri Quran (أميري قرآن)</option>
+              <option value="scheherazade">Scheherazade New (نسخي كلاسيكي)</option>
+              <option value="notonaskh">Noto Naskh Arabic (نسخي حديث)</option>
             </select>
           </div>
         </div>
@@ -1345,7 +1363,11 @@
 
     const FONT_STACKS = {
       digitalkhatt: '"DigitalKhatt", "Amiri Quran", serif',
-      amiri: '"Amiri Quran", serif'
+      uthmanichafs: '"UthmanicHafs", "Amiri Quran", serif',
+      hafssmart: '"HafsSmart", "Amiri Quran", serif',
+      amiri: '"Amiri Quran", serif',
+      scheherazade: '"Scheherazade New", "Amiri Quran", serif',
+      notonaskh: '"Noto Naskh Arabic", "Amiri Quran", serif'
     };
 
     const RIWAYAT = [
