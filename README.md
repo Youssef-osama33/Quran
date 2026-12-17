@@ -1,5 +1,6 @@
 # qiraat-data
 
+
 An open, schema-validated, diff-based dataset for the **Ten Canonical Qira'at (القراءات العشر الصغرى — 20 Riwayat)** via *Ash-Shatibiyyah* and *Ad-Durrah*, built on a word-tokenized Hafs Uthmani base text with authentic **six-school verse-counting segmentation (عدّ الآي)**.
 
 > **Current Release (`v0.3.0-alpha`):** Full **20 / 20 riwayat** coverage across **38 surahs** — Al-Fatihah (`001`) and the entirety of Juz Amma (`078–114`).
