@@ -1299,7 +1299,7 @@
       "kufi_ayahs": [
         36
       ],
-      "text_uthmani": "أَيَحْسَبُ ٱلْإِنسَـٰنُ أَن يُتْرَكَ سُدًى",
+      "text_uthmani": "أَيَحْسَبُ ٱلْإِنسَـٰنُ أَن يُتْرَكَ سُدٜى",
       "words": [
         {
           "w": 1,
@@ -1332,9 +1332,24 @@
         {
           "w": 5,
           "loc": "75:36:5",
-          "text": "سُدًى",
+          "text": "سُدٜى",
           "imlaei_base": "سدى",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "سُدٜى",
+              "condition": "waqf_only",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "verified"
+            }
+          ]
         }
       ]
     },

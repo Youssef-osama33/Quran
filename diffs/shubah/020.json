@@ -71,6 +71,28 @@
       "reviewer_notes": "إسكان ياء الإضافة لشعبة في (وَلِي فِيهَا)، بخلاف فتح ورش وحفص."
     },
     {
+      "loc": "20:58:14",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "سُوًى",
+      "variants": [
+        {
+          "text": "سُوٜى",
+          "condition": "waqf_only",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 308,
+        "bayt_text": "رَمَى صُحْبَةٌ أَعْمَى فِي الاِسْراءِ ثَانِيًا ... سُوًى وَسُدًى فِي الْوَقْفِ عَنْهُمْ تَسَبَّلاِ"
+      },
+      "status": "verified",
+      "reviewer_notes": "سُوًى — إمالة وقفاً لصحبة (الشاطبية 308: سُوًى وَسُدًى فِي الْوَقْفِ عَنْهُمْ تَسَبَّلاِ؛ ويؤيده 873)."
+    },
+    {
       "loc": "20:61:10",
       "op": "replace",
       "category": "farsh",

@@ -12915,8 +12915,8 @@
       }
     },
     "shubah": {
-      "total_entries": 637,
-      "verified_entries": 637,
+      "total_entries": 639,
+      "verified_entries": 639,
       "reviewed_entries": 0,
       "draft_entries": 0,
       "verified_surahs": 85,
@@ -13055,8 +13055,8 @@
           "state": "verified"
         },
         "20": {
-          "total": 12,
-          "verified": 12,
+          "total": 13,
+          "verified": 13,
           "reviewed": 0,
           "draft": 0,
           "state": "verified"
@@ -13440,8 +13440,8 @@
           "state": "verified"
         },
         "75": {
-          "total": 3,
-          "verified": 3,
+          "total": 4,
+          "verified": 4,
           "reviewed": 0,
           "draft": 0,
           "state": "verified"

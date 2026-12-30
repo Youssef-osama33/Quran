@@ -45,6 +45,28 @@
       "reviewer_notes": "قراءة شعبة بترك السكت في (مَن رَّاقٍ) وإدغام النون في الراء بلا غنة مع الجمهور، بخلاف سكت حفص."
     },
     {
+      "loc": "75:36:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "سُدًى",
+      "variants": [
+        {
+          "text": "سُدٜى",
+          "condition": "waqf_only",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 308,
+        "bayt_text": "رَمَى صُحْبَةٌ أَعْمَى فِي الاِسْراءِ ثَانِيًا ... سُوًى وَسُدًى فِي الْوَقْفِ عَنْهُمْ تَسَبَّلاِ"
+      },
+      "status": "verified",
+      "reviewer_notes": "سُدًى — إمالة وقفاً لصحبة (الشاطبية 308 و873: وَفِيهِ وَفِي سُدىً مُمَالُ وُقُوفٍ)."
+    },
+    {
       "loc": "75:37:6",
       "op": "replace",
       "category": "farsh",
