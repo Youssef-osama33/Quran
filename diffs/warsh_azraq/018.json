@@ -41,9 +41,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -62,10 +62,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -77,15 +77,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -96,26 +98,6 @@
       "variants": [
         {
           "text": "ٱفْوَٰهِهِمُۥٓ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:5:14",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَقُولُونَ",
-      "variants": [
-        {
-          "text": "يَّقُولُونَ",
           "condition": "always",
           "usul_tags": []
         }
@@ -145,9 +127,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -167,9 +149,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -209,9 +191,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -230,10 +212,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -252,10 +234,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -287,15 +269,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -347,37 +331,17 @@
         {
           "text": "ٱوَى",
           "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:10:12",
-      "op": "replace",
-      "category": "usul",
-      "base_text": "وَهَيِّئْ",
-      "variants": [
-        {
-          "text": "وَهَيِّىـْٔ",
-          "condition": "always",
           "usul_tags": [
-            "ibdal"
+            "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -389,15 +353,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -409,15 +375,17 @@
         {
           "text": "ٱمْرِنَا",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -437,9 +405,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -478,10 +446,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -501,9 +469,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -523,9 +491,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -537,15 +505,17 @@
         {
           "text": "فَمَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -557,15 +527,17 @@
         {
           "text": "ٱظْلَمُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -585,31 +557,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:16:15",
-      "op": "replace",
-      "category": "usul",
-      "base_text": "وَيُهَيِّئْ",
-      "variants": [
-        {
-          "text": "وَيُهَيِّىـْٔ",
-          "condition": "always",
-          "usul_tags": [
-            "ibdal"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": 213,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -621,15 +571,17 @@
         {
           "text": "مِّنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -641,15 +593,17 @@
         {
           "text": "ٱمْرِكُم",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -701,15 +655,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -733,26 +689,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
-      "loc": "18:17:24",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَهْدِ",
-      "variants": [
-        {
-          "text": "يَّهْدِ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
       "loc": "18:17:27",
       "op": "replace",
       "category": "farsh",
@@ -760,26 +696,6 @@
       "variants": [
         {
           "text": "ٱلْمُهْتَدِۦ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:17:29",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُضْلِلْ",
-      "variants": [
-        {
-          "text": "يُّضْلِلْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -841,15 +757,17 @@
         {
           "text": "ٱوْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -868,10 +786,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -883,15 +801,17 @@
         {
           "text": "فَلْيَنظُرَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -903,15 +823,17 @@
         {
           "text": "ٱيُّهَآ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -931,9 +853,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -953,9 +875,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -974,10 +896,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -988,26 +910,6 @@
       "variants": [
         {
           "text": "ٱنَّهُمُۥٓ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:20:3",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَظْهَرُوا۟",
-      "variants": [
-        {
-          "text": "يَّظْهَرُواْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -1036,10 +938,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1078,10 +980,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1100,10 +1002,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1162,10 +1064,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1184,10 +1086,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1206,10 +1108,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1221,15 +1123,17 @@
         {
           "text": "ٱنِّى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1240,26 +1144,6 @@
       "variants": [
         {
           "text": "ٱلَّآ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:24:3",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءَ",
-      "variants": [
-        {
-          "text": "يَّشَآءَ",
           "condition": "always",
           "usul_tags": []
         }
@@ -1289,9 +1173,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1331,9 +1215,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1393,9 +1277,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1407,15 +1291,17 @@
         {
           "text": "مَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1427,15 +1313,17 @@
         {
           "text": "ٱغْفَلْنَا",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1455,9 +1343,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1477,29 +1365,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:29:8",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَمَن",
-      "variants": [
-        {
-          "text": "وَّمَن",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1511,15 +1379,17 @@
         {
           "text": "فَلْيَكْفُرِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1531,15 +1401,17 @@
         {
           "text": "ٱنَّآ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1551,35 +1423,17 @@
         {
           "text": "ٱحَاطَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:29:19",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَسْتَغِيثُوا۟",
-      "variants": [
-        {
-          "text": "يَّسْتَغِيثُواْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1599,9 +1453,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1633,15 +1487,17 @@
         {
           "text": "مَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1653,15 +1509,17 @@
         {
           "text": "ٱحْسَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1701,9 +1559,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1715,15 +1573,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1735,15 +1595,17 @@
         {
           "text": "ٱسَاوِرَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1783,9 +1645,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1797,15 +1659,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1837,15 +1701,17 @@
         {
           "text": "ءَاتَتُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1904,10 +1770,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 170,
-        "bayt_text": ""
+        "bayt_number": 519,
+        "bayt_text": "وَمَدُّ أَناَ في الْوَصْلَ مَعْ ضَمِّ هَمْزَةٍ ... وَفَتْحٍ أَتَى وَالْخُلْفُ في الْكَسْرِ بُجِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -1967,9 +1833,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2008,10 +1874,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 170,
-        "bayt_text": ""
+        "bayt_number": 519,
+        "bayt_text": "وَمَدُّ أَناَ في الْوَصْلَ مَعْ ضَمِّ هَمْزَةٍ ... وَفَتْحٍ أَتَى وَالْخُلْفُ في الْكَسْرِ بُجِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2031,9 +1897,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2073,9 +1939,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2147,15 +2013,17 @@
         {
           "text": "لَمُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2167,15 +2035,17 @@
         {
           "text": "ٱشْرِكْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2235,9 +2105,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2249,15 +2119,17 @@
         {
           "text": "ٱنزَلْنَٰهُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2277,9 +2149,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2299,9 +2171,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2341,9 +2213,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2362,10 +2234,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2384,10 +2256,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2406,10 +2278,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2421,15 +2293,17 @@
         {
           "text": "ٱلَّآ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2449,9 +2323,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2463,15 +2337,17 @@
         {
           "text": "عَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2483,15 +2359,17 @@
         {
           "text": "ٱمْرِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2511,9 +2389,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2533,9 +2411,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2555,9 +2433,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2577,9 +2455,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2599,9 +2477,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2620,10 +2498,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2643,9 +2521,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2665,9 +2543,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2687,9 +2565,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2741,15 +2619,17 @@
         {
           "text": "وَمَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2761,15 +2641,17 @@
         {
           "text": "ٱظْلَمُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2808,10 +2690,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2822,26 +2704,6 @@
       "variants": [
         {
           "text": "ٱنْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:57:19",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَفْقَهُوهُ",
-      "variants": [
-        {
-          "text": "يَّفْقَهُوهُ",
           "condition": "always",
           "usul_tags": []
         }
@@ -2870,10 +2732,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2893,9 +2755,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2948,36 +2810,17 @@
           "text": "يُوَ۬اخِذُهُم",
           "condition": "always",
           "usul_tags": [
-            "tashil"
+            "tashil",
+            "ibdal"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 182,
-        "bayt_text": ""
+        "bayt_number": 214,
+        "bayt_text": "سِوَى جُمْلَةِ الإِيوَاءِ وَالْوَاوُ عَنْهُ إِنْ ... تَفَتَّحَ إِثْرَ الضَّمِّ نَحْوُ مُؤَجَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:58:16",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَجِدُوا۟",
-      "variants": [
-        {
-          "text": "يَّجِدُواْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -2997,9 +2840,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3039,9 +2882,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3061,9 +2904,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3075,15 +2918,17 @@
         {
           "text": "أَوَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3095,15 +2940,17 @@
         {
           "text": "ٱمْضِيَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3123,9 +2970,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3157,15 +3004,17 @@
         {
           "text": "إِذَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3177,15 +3026,17 @@
         {
           "text": "ٱوَيْنَآ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3205,9 +3056,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3219,15 +3070,17 @@
         {
           "text": "أَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3239,15 +3092,17 @@
         {
           "text": "ٱذْكُرَهُۥ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3287,9 +3142,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3309,9 +3164,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3323,15 +3178,17 @@
         {
           "text": "هَلَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3343,15 +3200,17 @@
         {
           "text": "ٱتَّبِعُكَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3463,15 +3322,17 @@
         {
           "text": "أَلَمَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3503,15 +3364,17 @@
         {
           "text": "ٱنَّكَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3550,7 +3413,7 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 182,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -3565,15 +3428,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3585,15 +3450,17 @@
         {
           "text": "ٱمْرِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3645,15 +3512,17 @@
         {
           "text": "أَلَمَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3665,15 +3534,17 @@
         {
           "text": "ٱقُل",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3777,46 +3648,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
-      "loc": "18:77:11",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُضَيِّفُوهُمَا",
-      "variants": [
-        {
-          "text": "يُّضَيِّفُوهُمَا",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:77:17",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَنقَضَّ",
-      "variants": [
-        {
-          "text": "يَّنقَضَّ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
       "loc": "18:77:22",
       "op": "replace",
       "category": "farsh",
@@ -3853,9 +3684,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3887,15 +3718,17 @@
         {
           "text": "أَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3907,15 +3740,17 @@
         {
           "text": "ٱعِيبَهَا",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3935,9 +3770,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -3977,29 +3812,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:80:8",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُرْهِقَهُمَا",
-      "variants": [
-        {
-          "text": "يُّرْهِقَهُمَا",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4023,26 +3838,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
-      "loc": "18:82:18",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَبْلُغَآ",
-      "variants": [
-        {
-          "text": "يَّبْلُغَآ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
       "loc": "18:82:27",
       "op": "replace",
       "category": "farsh",
@@ -4051,15 +3846,17 @@
         {
           "text": "عَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4071,15 +3868,17 @@
         {
           "text": "ٱمْرِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4099,9 +3898,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4141,9 +3940,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4195,15 +3994,17 @@
         {
           "text": "مَنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4263,9 +4064,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4277,15 +4078,17 @@
         {
           "text": "مِنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4297,15 +4100,17 @@
         {
           "text": "ٱمْرِنَا",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4337,15 +4142,17 @@
         {
           "text": "وَقَدَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4357,15 +4164,17 @@
         {
           "text": "ٱحَطْنَا",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4425,9 +4234,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4447,9 +4256,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 213,
-        "bayt_text": ""
+        "bayt_text": "إِذَا سَكَنَتْ فَاءً مِنَ الْفِعْلِ هَمْزَةٌ ... فَوَرْشٌ يُرِيهَا حَرْفَ مَدٍّ مُبَدِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4469,9 +4278,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4503,15 +4312,17 @@
         {
           "text": "ٱجْعَلْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4551,9 +4362,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4564,26 +4375,6 @@
       "variants": [
         {
           "text": "ٱَنفُخُواْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:97:4",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَظْهَرُوهُ",
-      "variants": [
-        {
-          "text": "يَّظْهَرُوهُ",
           "condition": "always",
           "usul_tags": []
         }
@@ -4632,10 +4423,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_number": 322,
+        "bayt_text": "وَمَعْ كَافِرِينَ الْكافِرِينَ بِيَائِهِ ... وَهَارٍ رَوَى مُرْوٍ بِخُلْفٍ صَدٍ حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4647,15 +4438,17 @@
         {
           "text": "كَانَتَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4667,15 +4460,17 @@
         {
           "text": "ٱعْيُنُهُمْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4686,26 +4481,6 @@
       "variants": [
         {
           "text": "ٱفَحَسِبَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "18:102:5",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَتَّخِذُوا۟",
-      "variants": [
-        {
-          "text": "يَّتَّخِذُواْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -4774,10 +4549,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_number": 322,
+        "bayt_text": "وَمَعْ كَافِرِينَ الْكافِرِينَ بِيَائِهِ ... وَهَارٍ رَوَى مُرْوٍ بِخُلْفٍ صَدٍ حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4797,9 +4572,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 225,
-        "bayt_text": ""
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4819,9 +4594,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4873,15 +4648,17 @@
         {
           "text": "فَحَبِطَتَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4893,15 +4670,17 @@
         {
           "text": "ٱعْمَٰلُهُمْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4953,15 +4732,17 @@
         {
           "text": "قُلِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -4973,15 +4754,17 @@
         {
           "text": "ٱنَّمَآ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 225,
+        "bayt_text": "وَحَرِّكْ لِوَرْشٍ كُلَّ سَاكِنٍ آخِرٍ ... صَحِيحٍ بِشَكْلِ الْهَمْزِ واحْذِفْهُ مُسْهِلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -5001,9 +4784,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 313,
-        "bayt_text": ""
+        "bayt_text": "وَذُو الرَّاءِ وَرْشٌ بَيْنَ بَيْنَ وَفي أَرَا ... كَهُمْ وَذَوَاتِ الْيَا لَهُ الْخُلْفُ جُمِّلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
@@ -5022,10 +4805,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
-        "bayt_text": ""
+        "bayt_number": 111,
+        "bayt_text": "وَمِنْ قَبْلِ هَمْزِ الْقَطْعِ صِلْهَا لِوَرْشِهِمْ ... وَأَسْكَنَهاَ الْبَاقُونَ بَعْدُ لِتَكْمُلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     }
   ]

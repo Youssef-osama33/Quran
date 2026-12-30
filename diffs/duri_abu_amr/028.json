@@ -21,9 +21,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -62,11 +62,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
+        "bayt_number": null,
         "bayt_text": ""
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
+      "status": "reviewed",
+      "reviewer_notes": "إمالة لأبي عمرو (ذات راء/ياء) — نُقلت من 320؛ يُراجع رقم البيت الدقيق (290–337)."
     },
     {
       "loc": "28:7:4",
@@ -85,9 +85,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -107,49 +107,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:14:4",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱسْتَوَىٰٓ",
-      "variants": [
-        {
-          "text": "وَاَسْتَوَىٰٓ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:15:18",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "فَٱسْتَغَـٰثَهُ",
-      "variants": [
-        {
-          "text": "فَاَسْتَغَٰثَهُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -169,9 +129,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -231,9 +191,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -253,9 +213,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -275,29 +235,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:20:14",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "فَٱخْرُجْ",
-      "variants": [
-        {
-          "text": "فَاَخْرُجْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -336,11 +276,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
+      "reviewer_notes": "إمالة (الناس) المجرور للدوري عن أبي عمرو — يُراجع رقم البيت الدقيق."
     },
     {
       "loc": "28:23:13",
@@ -399,9 +339,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -421,9 +361,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -523,9 +463,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 320,
-        "bayt_text": ""
+        "bayt_text": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ... بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -545,9 +485,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -586,11 +526,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
+        "bayt_number": null,
         "bayt_text": ""
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
+      "status": "reviewed",
+      "reviewer_notes": "إمالة لأبي عمرو (ذات راء/ياء) — نُقلت من 320؛ يُراجع رقم البيت الدقيق (290–337)."
     },
     {
       "loc": "28:31:13",
@@ -609,9 +549,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -622,26 +562,6 @@
       "variants": [
         {
           "text": "اَ۟سْلُكْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:32:10",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱضْمُمْ",
-      "variants": [
-        {
-          "text": "وَاَضْمُمْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -771,9 +691,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -793,9 +713,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -834,30 +754,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
-        "bayt_text": ""
+        "bayt_number": 321,
+        "bayt_text": "كَأَبْصَارِهِمْ وَالدَّارِ ثُمَّ الْحِمَارِ مَعْ ... حِمَارِكَ وَالْكُفَّارِ وَاقْتَسْ لِتَنْضُلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:38:16",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "فَٱجْعَل",
-      "variants": [
-        {
-          "text": "فَاَجْعَل",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -897,49 +797,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:39:1",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱسْتَكْبَرَ",
-      "variants": [
-        {
-          "text": "وَاَسْتَكْبَرَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:40:6",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "فَٱنظُرْ",
-      "variants": [
-        {
-          "text": "فَاَنظُرْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -958,11 +818,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
+        "bayt_number": null,
         "bayt_text": ""
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
+      "status": "reviewed",
+      "reviewer_notes": "إمالة لأبي عمرو (ذات راء/ياء) — نُقلت من 320؛ يُراجع رقم البيت الدقيق (290–337)."
     },
     {
       "loc": "28:41:5",
@@ -981,9 +841,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 320,
-        "bayt_text": ""
+        "bayt_text": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ... بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1023,9 +883,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1044,11 +904,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
+      "reviewer_notes": "إمالة (الناس) المجرور للدوري عن أبي عمرو — يُراجع رقم البيت الدقيق."
     },
     {
       "loc": "28:45:5",
@@ -1087,9 +947,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1109,9 +969,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1122,26 +982,6 @@
       "variants": [
         {
           "text": "سَٰحِرَانِ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:50:5",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "فَٱعْلَمْ",
-      "variants": [
-        {
-          "text": "فَاَعْلَمْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -1168,10 +1008,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1190,11 +1030,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
+        "bayt_number": null,
         "bayt_text": ""
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
+      "status": "reviewed",
+      "reviewer_notes": "إمالة لأبي عمرو (ذات راء/ياء) — نُقلت من 320؛ يُراجع رقم البيت الدقيق (290–337)."
     },
     {
       "loc": "28:59:17",
@@ -1212,11 +1052,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
+        "bayt_number": null,
         "bayt_text": ""
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
+      "status": "reviewed",
+      "reviewer_notes": "إمالة لأبي عمرو (ذات راء/ياء) — نُقلت من 320؛ يُراجع رقم البيت الدقيق (290–337)."
     },
     {
       "loc": "28:60:7",
@@ -1272,10 +1112,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1372,10 +1212,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1395,9 +1235,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1417,29 +1257,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 315,
-        "bayt_text": ""
+        "bayt_text": "وَكَيْفَ أَتَتْ فَعْلَى وَآخِرُ آيِ مَا ... تَقَدَّمَ لِلبَصْرِيْ سِوَى رَاهُمَا اعْتَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:77:1",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱبْتَغِ",
-      "variants": [
-        {
-          "text": "وَاَبْتَغِ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1539,9 +1359,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 320,
-        "bayt_text": ""
+        "bayt_text": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ... بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
@@ -1600,30 +1420,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 320,
-        "bayt_text": ""
+        "bayt_number": 322,
+        "bayt_text": "وَمَعْ كَافِرِينَ الْكافِرِينَ بِيَائِهِ ... وَهَارٍ رَوَى مُرْوٍ بِخُلْفٍ صَدٍ حَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "28:87:10",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱدْعُ",
-      "variants": [
-        {
-          "text": "وَاَدْعُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     }
   ]

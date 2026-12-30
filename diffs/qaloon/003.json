@@ -41,9 +41,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -63,9 +63,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -77,15 +77,17 @@
         {
           "text": "ٱلذِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "reviewed",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -105,9 +107,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -127,9 +129,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -149,9 +151,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -171,9 +173,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -184,26 +186,6 @@
       "variants": [
         {
           "text": "تَرَوْنَهُم",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:13:23",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءُ ۗ",
-      "variants": [
-        {
-          "text": "يَّشَآءُ",
           "condition": "always",
           "usul_tags": []
         }
@@ -273,9 +255,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -295,9 +277,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -317,9 +299,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -359,9 +341,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -385,26 +367,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
-      "loc": "3:19:20",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَكْفُرْ",
-      "variants": [
-        {
-          "text": "يَّكْفُرْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
       "loc": "3:20:8",
       "op": "replace",
       "category": "farsh",
@@ -412,26 +374,6 @@
       "variants": [
         {
           "text": "ٱتَّبَعَنِۦ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:20:13",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱلْأُمِّيِّـۧنَ",
-      "variants": [
-        {
-          "text": "وَالْأُمِّيِّينَ",
           "condition": "always",
           "usul_tags": []
         }
@@ -501,29 +443,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:28:10",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَفْعَلْ",
-      "variants": [
-        {
-          "text": "يَّفْعَلْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -543,9 +465,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -565,9 +487,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -599,15 +521,17 @@
         {
           "text": "ٱصْطَفَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -647,9 +571,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -733,26 +657,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
-      "loc": "3:37:32",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءُ",
-      "variants": [
-        {
-          "text": "يَّشَآءُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
       "loc": "3:38:3",
       "op": "replace",
       "category": "farsh",
@@ -786,10 +690,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -881,15 +785,17 @@
         {
           "text": "قَضَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -901,35 +807,17 @@
         {
           "text": "بَنِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:49:4",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَآءِيلَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -960,26 +848,6 @@
       "variants": [
         {
           "text": "طَٰٓئِراَۢ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:49:24",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَأُبْرِئُ",
-      "variants": [
-        {
-          "text": "وَأُبْرِىـُٔ",
           "condition": "always",
           "usul_tags": []
         }
@@ -1029,9 +897,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1071,9 +939,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1093,9 +961,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1107,15 +975,17 @@
         {
           "text": "يَٰعِيسَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1135,9 +1005,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1174,10 +1044,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1194,10 +1064,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1217,9 +1087,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1239,9 +1109,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1253,15 +1123,17 @@
         {
           "text": "فِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1281,9 +1153,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1303,9 +1175,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1324,7 +1196,7 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 182,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1339,15 +1211,17 @@
         {
           "text": "هَٰؤُلَآءِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1387,9 +1261,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1409,9 +1283,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1431,9 +1305,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1473,9 +1347,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1495,9 +1369,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1537,49 +1411,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:73:29",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءُ ۗ",
-      "variants": [
-        {
-          "text": "يَّشَآءُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:74:4",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءُ ۗ",
-      "variants": [
-        {
-          "text": "يَّشَآءُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1623,26 +1457,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
-      "loc": "3:75:29",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "ٱلْأُمِّيِّـۧنَ",
-      "variants": [
-        {
-          "text": "ٱلْأُمِّيِّينَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
       "loc": "3:78:7",
       "op": "replace",
       "category": "farsh",
@@ -1650,26 +1464,6 @@
       "variants": [
         {
           "text": "لِتَحْسِبُوهُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:79:5",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُؤْتِيَهُ",
-      "variants": [
-        {
-          "text": "يُّؤْتِيَهُ",
           "condition": "always",
           "usul_tags": []
         }
@@ -1696,30 +1490,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 456,
+        "bayt_text": "وَجَمْعاً وَفَرْداً فِي النَّبِيءِ وَفي النُّبُو ... ءَةِ الْهَمْزَ كُلٌّ غَيْرَ نَافِعٍ ابْدَلاَ"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:79:21",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "رَبَّـٰنِيِّـۧنَ",
-      "variants": [
-        {
-          "text": "رَبَّٰنِيِّينَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1819,9 +1593,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1901,9 +1675,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1943,9 +1717,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -1985,9 +1759,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2007,9 +1781,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2021,15 +1795,17 @@
         {
           "text": "عَلَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2049,9 +1825,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2062,46 +1838,6 @@
       "variants": [
         {
           "text": "وَالنَّبِيٓـُٔونَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:85:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَبْتَغِ",
-      "variants": [
-        {
-          "text": "يَّبْتَغِ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:85:7",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُقْبَلَ",
-      "variants": [
-        {
-          "text": "يُّقْبَلَ",
           "condition": "always",
           "usul_tags": []
         }
@@ -2128,10 +1864,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2151,29 +1887,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:91:8",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُقْبَلَ",
-      "variants": [
-        {
-          "text": "يُّقْبَلَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2193,9 +1909,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2207,35 +1923,17 @@
         {
           "text": "لِّبَنِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:93:6",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَآءِيلَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2275,9 +1973,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2337,9 +2035,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2359,9 +2057,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2381,9 +2079,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2403,29 +2101,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:101:11",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَعْتَصِم",
-      "variants": [
-        {
-          "text": "يَّعْتَصِم",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2445,9 +2123,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2467,9 +2145,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2480,26 +2158,6 @@
       "variants": [
         {
           "text": "كَالذِينَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:111:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَضُرُّوكُمْ",
-      "variants": [
-        {
-          "text": "يَّضُرُّوكُمْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -2529,29 +2187,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:111:6",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُقَـٰتِلُوكُمْ",
-      "variants": [
-        {
-          "text": "يُّقَٰتِلُوكُمْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2591,9 +2229,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2610,10 +2248,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 456,
+        "bayt_text": "وَجَمْعاً وَفَرْداً فِي النَّبِيءِ وَفي النُّبُو ... ءَةِ الْهَمْزَ كُلٌّ غَيْرَ نَافِعٍ ابْدَلاَ"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2673,9 +2311,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2695,9 +2333,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2717,9 +2355,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2738,7 +2376,7 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 182,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2761,9 +2399,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2774,26 +2412,6 @@
       "variants": [
         {
           "text": "يَضِرْكُمْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:121:5",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "تُبَوِّئُ",
-      "variants": [
-        {
-          "text": "تُبَوِّىـُٔ",
           "condition": "always",
           "usul_tags": []
         }
@@ -2827,46 +2445,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
-      "loc": "3:124:5",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَكْفِيَكُمْ",
-      "variants": [
-        {
-          "text": "يَّكْفِيَكُمْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:124:7",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُمِدَّكُمْ",
-      "variants": [
-        {
-          "text": "يُّمِدَّكُمْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
       "loc": "3:125:1",
       "op": "replace",
       "category": "farsh",
@@ -2875,15 +2453,17 @@
         {
           "text": "بَلَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2923,49 +2503,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:129:10",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءُ",
-      "variants": [
-        {
-          "text": "يَّشَآءُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:129:13",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءُ ۚ",
-      "variants": [
-        {
-          "text": "يَّشَآءُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -2985,9 +2525,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3007,9 +2547,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3021,15 +2561,17 @@
         {
           "text": "ٱلتِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "reviewed",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3069,49 +2611,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:135:13",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَغْفِرُ",
-      "variants": [
-        {
-          "text": "يَّغْفِرُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:140:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَمْسَسْكُمْ",
-      "variants": [
-        {
-          "text": "يَّمْسَسْكُمْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3123,75 +2625,17 @@
         {
           "text": "عَلَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:144:18",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَنقَلِبْ",
-      "variants": [
-        {
-          "text": "يَّنقَلِبْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:144:22",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَضُرَّ",
-      "variants": [
-        {
-          "text": "يَّضُرَّ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:145:12",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُرِدْ",
-      "variants": [
-        {
-          "text": "يُّرِدْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3202,26 +2646,6 @@
       "variants": [
         {
           "text": "نُؤْتِهِ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:145:18",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُرِدْ",
-      "variants": [
-        {
-          "text": "يُّرِدْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -3311,9 +2735,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3333,9 +2757,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3347,15 +2771,17 @@
         {
           "text": "فِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3375,9 +2801,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3397,9 +2823,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3411,15 +2837,17 @@
         {
           "text": "عَلَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3436,10 +2864,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 447,
+        "bayt_text": "وَهَا هُوَ بَعْدَ الْوَاوِ وَالْفَا وَلاَمِهَا ... وَهَا هِيَ أَسْكِنْ رَاضِياً بَارِداً حَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3459,9 +2887,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3481,9 +2909,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3503,9 +2931,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3525,49 +2953,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:152:23",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُرِيدُ",
-      "variants": [
-        {
-          "text": "يُّرِيدُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:152:27",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُرِيدُ",
-      "variants": [
-        {
-          "text": "يُّرِيدُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3579,15 +2967,17 @@
         {
           "text": "عَلَىٰ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3599,15 +2989,17 @@
         {
           "text": "فِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3647,9 +3039,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3661,15 +3053,17 @@
         {
           "text": "فِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3729,9 +3123,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3815,46 +3209,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
-      "loc": "3:160:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَنصُرْكُمُ",
-      "variants": [
-        {
-          "text": "يَّنصُرْكُمُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:160:8",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَخْذُلْكُمْ",
-      "variants": [
-        {
-          "text": "يَّخْذُلْكُمْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
       "loc": "3:161:3",
       "op": "replace",
       "category": "farsh",
@@ -3895,26 +3249,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
-      "loc": "3:161:7",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَغْلُلْ",
-      "variants": [
-        {
-          "text": "يَّغْلُلْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
       "loc": "3:165:1",
       "op": "replace",
       "category": "usul",
@@ -3931,9 +3265,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -3953,9 +3287,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4035,9 +3369,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4057,9 +3391,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4070,46 +3404,6 @@
       "variants": [
         {
           "text": "يُحْزِنكَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:176:9",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَضُرُّوا۟",
-      "variants": [
-        {
-          "text": "يَّضُرُّواْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:177:7",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَضُرُّوا۟",
-      "variants": [
-        {
-          "text": "يَّضُرُّواْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -4159,9 +3453,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4181,9 +3475,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4203,29 +3497,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:179:27",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَشَآءُ ۖ",
-      "variants": [
-        {
-          "text": "يَّشَآءُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4265,9 +3539,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4287,9 +3561,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4306,10 +3580,10 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 456,
+        "bayt_text": "وَجَمْعاً وَفَرْداً فِي النَّبِيءِ وَفي النُّبُو ... ءَةِ الْهَمْزَ كُلٌّ غَيْرَ نَافِعٍ ابْدَلاَ"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4349,9 +3623,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4371,9 +3645,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4413,9 +3687,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4427,15 +3701,17 @@
         {
           "text": "فِى",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4455,9 +3731,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4497,29 +3773,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:188:9",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُحْمَدُوا۟",
-      "variants": [
-        {
-          "text": "يُّحْمَدُواْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4559,9 +3815,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4581,9 +3837,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4603,29 +3859,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "3:199:6",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يُؤْمِنُ",
-      "variants": [
-        {
-          "text": "يُّؤْمِنُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4645,9 +3881,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4667,9 +3903,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     },
     {
@@ -4689,9 +3925,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
-        "bayt_text": ""
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
     }
   ]

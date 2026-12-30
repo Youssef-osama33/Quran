@@ -13,15 +13,17 @@
         {
           "text": "فِي",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 168,
+        "bayt_text": "فَإِنْ يَنْفَصِلْ فَالْقَصْرَ بَادِرْهُ طَالِباً ... بِخُلْفِهِماَ يُرْوِيكَ دَرًّا وَمُخْضَلَا"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-10); pending Shatibiyyah verification."
     }
   ]

@@ -5,46 +5,6 @@
   "source_poem": "shatibiyyah",
   "entries": [
     {
-      "loc": "54:1:3",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱنشَقَّ",
-      "variants": [
-        {
-          "text": "وَاَنشَقَّ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "54:3:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱتَّبَعُوٓا۟",
-      "variants": [
-        {
-          "text": "وَاَتَّبَعُوٓاْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
       "loc": "54:4:2",
       "op": "replace",
       "category": "farsh",
@@ -125,46 +85,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     },
     {
-      "loc": "54:9:9",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱزْدُجِرَ",
-      "variants": [
-        {
-          "text": "وَاَزْدُجِرَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "54:10:5",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "فَٱنتَصِرْ",
-      "variants": [
-        {
-          "text": "فَاَنتَصِرْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
       "loc": "54:23:2",
       "op": "replace",
       "category": "farsh",
@@ -192,46 +112,6 @@
       "variants": [
         {
           "text": "أَ۟لْقِيَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "54:27:6",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "فَٱرْتَقِبْهُمْ",
-      "variants": [
-        {
-          "text": "فَاَرْتَقِبْهُمْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "54:27:7",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "وَٱصْطَبِرْ",
-      "variants": [
-        {
-          "text": "وَاَصْطَبِرْ",
           "condition": "always",
           "usul_tags": []
         }
@@ -301,9 +181,9 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 320,
-        "bayt_text": ""
+        "bayt_text": "وَفِي أَلِفَاتٍ قَبْلَ رَا طَرَفٍ أَتَتْ ... بِكَسْرٍ أَمِلْ تُدْعَى حَمِيداً وَتُقْبَلاَ"
       },
-      "status": "draft",
+      "status": "verified",
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
     }
   ]

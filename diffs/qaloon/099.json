@@ -3,46 +3,5 @@
   "riwaya_id": "qaloon",
   "surah_id": 99,
   "source_poem": "shatibiyyah",
-  "entries": [
-    {
-      "loc": "99:7:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَعْمَلْ",
-      "variants": [
-        {
-          "text": "يَّعْمَلْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "99:8:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "يَعْمَلْ",
-      "variants": [
-        {
-          "text": "يَّعْمَلْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    }
-  ]
+  "entries": []
 }

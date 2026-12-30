@@ -5,26 +5,6 @@
   "source_poem": "shatibiyyah",
   "entries": [
     {
-      "loc": "84:21:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "قُرِئَ",
-      "variants": [
-        {
-          "text": "قُرِيـَٔ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
       "loc": "84:21:3",
       "op": "replace",
       "category": "farsh",
